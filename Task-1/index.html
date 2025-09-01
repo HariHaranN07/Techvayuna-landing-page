@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVayuna</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="tech vayuna logo.png" alt="TechVayuna Logo" class="logo-img">
+                <span>TechVayuna</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="logo-section">
+                    <div class="phoenix-logo">
+                        <img src="tech vayuna logo.png" alt="TechVayuna Logo" class="main-logo-img">
+                    </div>
+                    <div class="logo-text">
+                        <h1 class="hero-title">
+                            <span class="tech-text">TECH</span>
+                            <br><span class="vayuna-text">VAYUNA</span>
+                        </h1>
+                    </div>
+                </div>
+                <h2 class="hero-subtitle">Innovate. Lead. Inspire.</h2>
+                <p class="hero-description">
+                    We organize a wide variety of events throughout the year including lectures and webinars by prominent speakers.
+                </p>
+                <p class="hero-commitment">
+                    We are committed to build the best learning experience.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                        <i class="fas fa-ticket-alt"></i>
+                        Join Us
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('about')">
+                        <i class="fas fa-play"></i>
+                        Learn More
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-elements">
+                    <div class="floating-icon" style="--delay: 0s">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="floating-icon" style="--delay: 1s">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="floating-icon" style="--delay: 2s">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="floating-icon" style="--delay: 3s">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About TechVayuna</h2>
+                <p>Empowering the next generation of tech innovators</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who We Are</h3>
+                    <p>
+                        Techvayuna is a combination of technology and innovation.Our main area of work is to be imparting knowledge in the area of innovations and latest technical trends in the field of computer science .The motto of this club is to help students adjust into the world of new technologies and revolutionary innovations.
+                    </p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Events</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-slider" aria-label="TechVayuna gallery">
+                        <div class="slides">
+                            <img src="images/SnapInsta.to_471540710_877565081114893_9195003529549446360_n.jpg" alt="TechVayuna event 2" loading="lazy" />
+                            <img src="images/SnapInsta.to_471529346_1530224154346005_7240932127873284904_n.jpg" alt="TechVayuna event 1" loading="lazy" />
+                            <img src="images/SnapInsta.to_471593218_9023020617788213_4651710635324314831_n.jpg" alt="TechVayuna event 3" loading="lazy" />
+                            <img src="images/SnapInsta.to_471621819_1018944986657915_143702470356018898_n.jpg" alt="TechVayuna event 4" loading="lazy" />
+                            <img src="images/SnapInsta.to_471644363_1523928514934378_3916159569688096235_n.jpg" alt="TechVayuna event 5" loading="lazy" />
+                            <img src="images/SnapInsta.to_471669191_552792647582358_4899179803123892690_n.jpg" alt="TechVayuna event 6" loading="lazy" />
+                            <img src="images/SnapInsta.to_471683645_2920774784747341_3165657643908047684_n.jpg" alt="TechVayuna event 7" loading="lazy" />
+                        </div>
+                        <button class="slider-btn prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                        <button class="slider-btn next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                        <div class="slider-dots" role="tablist" aria-label="Select slide"></div>
+                        <div class="slider-progress"><span class="bar"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Gallery</h2>
+                <p>Capturing moments of innovation and collaboration</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="events">
+                    <img src="images/images 2/SnapInsta.to_311474888_875509090031018_8234924621951532956_n.jpg" alt="TechVayuna Event 1" loading="lazy">
+                </div>
+                <div class="gallery-item" data-category="workshops">
+                    <img src="images/images 2/SnapInsta.to_311519466_521872289774113_3165997843383580955_n.jpg" alt="TechVayuna Workshop" loading="lazy">
+                </div>
+                <div class="gallery-item" data-category="networking">
+                    <img src="images/images 2/SnapInsta.to_311733100_592929469296945_8280478733660078378_n.jpg" alt="TechVayuna Networking" loading="lazy">
+                </div>
+                <div class="gallery-item" data-category="competitions">
+                    <img src="images/images 2/SnapInsta.to_311524688_833615970987817_1142334557756026667_n.jpg" alt="TechVayuna Competition" loading="lazy">
+                </div>
+                <div class="gallery-item" data-category="team">
+                    <img src="images/images 2/SnapInsta.to_311035543_1304714720303847_60729926528773384_n.jpg" alt="TechVayuna Team" loading="lazy">
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="images/images 2/SnapInsta.to_311647936_2299818603505076_441804126857733625_n.jpg" alt="TechVayuna Event 2" loading="lazy">
+                </div>
+                <div class="gallery-item" data-category="workshops">
+                    <img src="images/images 2/SnapInsta.to_311304259_3241185942862489_994330554428873444_n.jpg" alt="TechVayuna Workshop 2" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Join the Innovation?</h2>
+                <p>Don't miss out on this incredible opportunity to be part of something extraordinary.</p>
+                <div class="cta-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="interest">
+                            <option value="">Select Your Interest</option>
+                            <option value="ai">Artificial Intelligence</option>
+                            <option value="web">Web Development</option>
+                            <option value="mobile">Content</option>
+                            <option value="data"> Data Analytics</option>
+                            <option value="cyber">Media</option>
+                            <option value="marketing">PR & Marketing</option>
+                            <option value="design">Design</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="query" rows="4" placeholder="Your query (optional)"></textarea>
+                    </div>
+                    <button class="btn btn-primary btn-large" onclick="handleRegistration()">
+                        <i class="fas fa-paper-plane"></i>
+                        Register for Summit
+                    </button>
+                </div>
+                                <div class="social-links">
+                    <a href="https://www.instagram.com/tech_vayuna?igsh=MWlhanBlcmk3cjZzag==" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/techvayuna/" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/tech_vayuna" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechVayuna</h4>
+                    <p>Empowering innovation through technology and collaboration.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@techvayuna.com</p>
+                    <p><i class="fas fa-phone"></i>123-4567890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechVayuna. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
